@@ -1,0 +1,55 @@
+\subsection{Robustness training and ablation design}
+We study whether exposure to coordinate errors and missing observations
+improves PointNet part segmentation. We use a $2\times2$ factorial design
+with Gaussian jitter and random point dropout independently enabled.
+All conditions use the same ShapeNetPart split (12,105 training, 1,867
+validation and 2,874 test shapes). Each training example contains 2,048
+XYZ positions sampled with replacement from a centered, unit-radius shape.
+The model also receives the object category. We retain the baseline's
+isotropic scaling in $[0.8,1.25]$ and per-axis translation in $[-0.1,0.1]$.
+
+\paragraph{Coordinate jitter.}
+After scaling and translation, we add independent perturbations
+$\epsilon_i\sim\mathcal{N}(0,0.01^2 I_3)$ to each point $x_i$ after
+clipping each noise component to $[-0.05,0.05]$. Labels stay fixed.
+Small displacements encourage stability under localization error, while
+clipping limits extreme offsets. Thin parts may still be distorted.
+
+\paragraph{Random point dropout.}
+For each object we draw $p\sim U(0,0.20)$ and independently discard
+each sampled position with probability $p$. If all positions are removed,
+we retain one uniformly chosen position. We include each survivor once
+and sample survivors uniformly with replacement to restore 2,048 entries.
+We index coordinates and labels together. Varying the missing fraction
+encourages robustness to changes in sampling density. The expected drop
+rate is approximately 10\%, while individual realized rates vary. Sampling
+with replacement means the fraction of distinct coordinates lost varies.
+Repeated points also receive extra weight in the pointwise loss.
+In the combined arm we jitter before dropout so that duplicates share
+the same coordinates. Separate random streams pair the perturbations
+across arms and preserve the baseline scale and translation sequence.
+
+\paragraph{Controls and evaluation.}
+We specify 30 epochs per condition, batch size 16, seed 42, and Adam
+with initial learning rate $10^{-3}$ and weight decay $10^{-4}$.
+We select checkpoints by clean validation instance mIoU. The baseline
+uses PyTorch 2.11 on MPS. The three new runs use PyTorch 2.9.1 with
+CUDA 12.8 on an NVIDIA RTX 5060 Laptop GPU. Backend differences and
+the single-seed design limit conclusions
+about small differences between conditions.
+We reserve ShapeNet-C for evaluation. Jitter and global dropout measure
+robustness to related perturbations, while local dropout tests transfer
+to contiguous missing regions. We compare each intervention with the
+baseline and the combined arm with each single intervention. For an
+identical evaluation condition, the interaction in mIoU is
+$M_{\mathrm{both}}-M_{\mathrm{noise}}-M_{\mathrm{dropout}}+M_{\mathrm{base}}$.
+
+\paragraph{Severity protocol.}
+We use the stored ShapeNet-C files at five severities per corruption
+(suffixes 0 through 4), keeping their original point counts. Global
+dropout retains 1,536, 1,280, 1,024, 768 or 512 points. Even the mildest
+global dropout removes 25\%, above the maximum training probability.
+Training jitter is fixed independently of
+test severity. We report clean performance separately and compare each
+arm at matching severities. For point additions, all points enter the
+model and only targets marked 50 are excluded from semantic scoring.

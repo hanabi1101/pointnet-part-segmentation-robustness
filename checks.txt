@@ -1,0 +1,2 @@
+PASS: real part labels and consecutive batch noise
+PASS: 16 categories, aligned labels, paired interventions, fixed shapes

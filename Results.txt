@@ -1,0 +1,8 @@
+Instance mIoU (%) | unweighted condition means
+Model | Best epoch | Validation | Raw test | C clean | 35 corruptions | Jitter | Global dropout | Local dropout
+baseline | 26 | 83.408 | 80.669 | 80.487 | 73.338 | 75.026 | 80.955 | 78.961
+noise | 30 | 83.308 | 80.102 | 80.059 | 73.774 | 76.153 | 80.190 | 78.163
+dropout | 28 | 83.376 | 80.210 | 80.192 | 73.264 | 75.943 | 80.245 | 78.327
+both | 30 | 83.270 | 79.969 | 79.941 | 72.445 | 74.973 | 80.005 | 78.067
+Verified 30 epochs per arm, best validation epoch, checkpoint and data hashes for all 36 conditions per model.
+Single seed. A used MPS and B used CUDA. Timing includes shared GPU loads and interruptions.

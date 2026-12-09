@@ -1,0 +1,45 @@
+{
+  "repository": "https://github.com/yanx27/Pointnet_Pointnet2_pytorch",
+  "commit": "eb64fe0b4c24055559cea26299cb485dcb43d8dd",
+  "files": {
+    "models/pointnet_part_seg.py": {
+      "url": "https://raw.githubusercontent.com/yanx27/Pointnet_Pointnet2_pytorch/eb64fe0b4c24055559cea26299cb485dcb43d8dd/models/pointnet_part_seg.py",
+      "sha256": "a0870a6dd33ad98ce19875a53461b101ae27856b69f70b75e09dfe6ac2b26bd1"
+    },
+    "models/pointnet_utils.py": {
+      "url": "https://raw.githubusercontent.com/yanx27/Pointnet_Pointnet2_pytorch/eb64fe0b4c24055559cea26299cb485dcb43d8dd/models/pointnet_utils.py",
+      "sha256": "ca308e7f3b51cd71ddcb4c611aea1a0a566c3f536694b5ecfe142e24aff959d1"
+    },
+    "data_utils/ShapeNetDataLoader.py": {
+      "url": "https://raw.githubusercontent.com/yanx27/Pointnet_Pointnet2_pytorch/eb64fe0b4c24055559cea26299cb485dcb43d8dd/data_utils/ShapeNetDataLoader.py",
+      "sha256": "f0cdf8d89bf169899d653e829aef67e5f6ba66e9268f0ece36f15ed8ccc332ab"
+    },
+    "provider.py": {
+      "url": "https://raw.githubusercontent.com/yanx27/Pointnet_Pointnet2_pytorch/eb64fe0b4c24055559cea26299cb485dcb43d8dd/provider.py",
+      "sha256": "744b34d3b98abe3ad1e39ea89d43a56f4d8e9f72d9186afc9957d1f5955b1cc6"
+    },
+    "train_partseg.py": {
+      "url": "https://raw.githubusercontent.com/yanx27/Pointnet_Pointnet2_pytorch/eb64fe0b4c24055559cea26299cb485dcb43d8dd/train_partseg.py",
+      "sha256": "54ca416f7cca6e74b93266d50a7f4e717697bfabf57eb29a6aed8e6348b0aaa0"
+    },
+    "LICENSE": {
+      "url": "https://raw.githubusercontent.com/yanx27/Pointnet_Pointnet2_pytorch/eb64fe0b4c24055559cea26299cb485dcb43d8dd/LICENSE",
+      "sha256": "e87db35978e80247634bddd15029c7b69ec0ac9f492a6954133dbe08c71e1372"
+    },
+    "README.md": {
+      "url": "https://raw.githubusercontent.com/yanx27/Pointnet_Pointnet2_pytorch/eb64fe0b4c24055559cea26299cb485dcb43d8dd/README.md",
+      "sha256": "e722147c1017c8516c1f9e39dea31be204175630ec765a191890e0ac8708809b"
+    }
+  },
+  "model_adaptation": "Device placement for the three identity tensors in pointnet_utils.py; no architecture or loss changes.",
+  "upstream_checkpoint_candidates": [
+    {
+      "path": "log/part_seg/pointnet2_part_seg_msg/checkpoints/best_model.pth",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c98bf10d7f43c5f55435a96e173a5dcde82eec5",
+      "size": 21068052,
+      "url": "https://api.github.com/repos/yanx27/Pointnet_Pointnet2_pytorch/git/blobs/1c98bf10d7f43c5f55435a96e173a5dcde82eec5"
+    }
+  ]
+}
