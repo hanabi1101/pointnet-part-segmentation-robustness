@@ -1,0 +1,39 @@
+{
+  "status": "complete",
+  "epochs": 30,
+  "training_points": 2048,
+  "batch_size": 16,
+  "seed": 42,
+  "backend": "mps",
+  "best_validation_epoch": 26,
+  "clean_raw_validation": {
+    "shapes": 1867,
+    "instance_mIoU": 0.8340786994290094,
+    "class_mIoU": 0.7468682412834201,
+    "point_accuracy": 0.9332778186930906
+  },
+  "clean_raw_test": {
+    "shapes": 2874,
+    "instance_mIoU": 0.8066924159959679,
+    "class_mIoU": 0.7397060353435486,
+    "point_accuracy": 0.9210688432389527
+  },
+  "shapenet_c_clean": {
+    "shapes": 2874,
+    "instance_mIoU": 0.804868296286407,
+    "class_mIoU": 0.7386816342239505,
+    "point_accuracy": 0.9205120938804802
+  },
+  "mean_35_corruptions_instance_mIoU": 0.7333762522107019,
+  "mean_35_corruptions_class_mIoU": 0.6767820882251139,
+  "recorded_train_and_validation_seconds": 16402.442341082933,
+  "corruption_evaluation_seconds": 1879.5609433728969,
+  "limitations": [
+    "Single seed, 30-epoch training budget",
+    "Known object category supplied",
+    "Native-point corrupted evaluation differs from the older 1024-point baseline",
+    "Target marker 50 masked only for metrics; its coordinates remain model inputs",
+    "Project-defined explicit metric policy; no official leaderboard or mCE claim",
+    "No Role B noise/dropout augmentation variants trained"
+  ]
+}
