@@ -15,6 +15,10 @@ All entries are instance mIoU (%), higher is better. The final column averages t
 
 Noise training improved mean jitter mIoU from 75.03% to 76.15%. Random dropout training scored below the baseline on both global and local dropout. Combining the two augmentations produced the lowest corrupted mean in this experiment. A single seed and differing hardware backends limit conclusions about small differences. [Detailed results](Results.txt) · [Per-condition metrics and training histories](results/)
 
+## Inference experiments
+
+[Part B rotation voting](B_rotation/) compares six inference strategies on the frozen baseline. Combining outlier filtering with entropy-weighted voting reached 77.63% mean instance mIoU across 35 corruptions. [Full report](B_rotation/output/pdf/PointNet_B_results.pdf)
+
 ## Experimental design
 
 - **Inputs and labels.** The network receives XYZ and the known object category and predicts one of 50 part labels. The shared split contains 12,105 training, 1,867 validation and 2,874 test objects. The loader centers each training shape, normalizes it to unit radius, and samples 2,048 positions with replacement.

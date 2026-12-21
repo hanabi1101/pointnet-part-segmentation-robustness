@@ -1,0 +1,10 @@
+{
+  "batch": 16,
+  "limit": 0,
+  "angle": 15,
+  "temperature": 0.1,
+  "all": true,
+  "epoch": 26,
+  "device": "cuda",
+  "sha256": "728324fb1c55f65ae4f81ecac769ef298572b95eb5316953ad1919bc7399913b"
+}

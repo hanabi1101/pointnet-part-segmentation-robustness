@@ -1,0 +1,218 @@
+{
+  "add_global_0.h5": {
+    "sha256": "0cdcc348a8aa3f0850b43ca9844fe2f2b652497a0652d391f4e8d4fd96a71f54",
+    "shapes": 2874,
+    "points": 2068,
+    "ignored": 57480
+  },
+  "add_global_1.h5": {
+    "sha256": "796719539edc69f9e7516be5ead2f1b00a9f7196f99d997c0421dbed745b606f",
+    "shapes": 2874,
+    "points": 2088,
+    "ignored": 114960
+  },
+  "add_global_2.h5": {
+    "sha256": "6fefa80a852a9903f2901f9b83442e07eb183e7f9580e5a021ddba1920747819",
+    "shapes": 2874,
+    "points": 2108,
+    "ignored": 172440
+  },
+  "add_global_3.h5": {
+    "sha256": "27669f094253c76121627c8896df36d69268f33af2e7292b2a4ebefc9e229edd",
+    "shapes": 2874,
+    "points": 2128,
+    "ignored": 229920
+  },
+  "add_global_4.h5": {
+    "sha256": "8d51700a3f5dbe5c6d0ea13943a31f0f4c1140fbd06d50cb529b8f2ede150b47",
+    "shapes": 2874,
+    "points": 2148,
+    "ignored": 287400
+  },
+  "add_local_0.h5": {
+    "sha256": "96ba91c79d513e2df2e3e4bf2f05df86159dccc9d19a3adb7ebd3a5d4ae2e23b",
+    "shapes": 2874,
+    "points": 2248,
+    "ignored": 574800
+  },
+  "add_local_1.h5": {
+    "sha256": "f19093d32134ca7169e7313eb6cae2593d94f35b62dbc622970121881aced087",
+    "shapes": 2874,
+    "points": 2448,
+    "ignored": 1149600
+  },
+  "add_local_2.h5": {
+    "sha256": "27960abc9c9b1f6e85134a1a597664b44e0f41a00e4dabf2513050fc2706cd29",
+    "shapes": 2874,
+    "points": 2648,
+    "ignored": 1724400
+  },
+  "add_local_3.h5": {
+    "sha256": "ac70248eaadcb085b0c21488c06c104401fae800fcec186d68059f81fbcf06b7",
+    "shapes": 2874,
+    "points": 2848,
+    "ignored": 2299200
+  },
+  "add_local_4.h5": {
+    "sha256": "0d217693bd7e7950052e3e2974ca1453f170e81932f3cf46db3849b63369c18c",
+    "shapes": 2874,
+    "points": 3048,
+    "ignored": 2874000
+  },
+  "clean.h5": {
+    "sha256": "c877da4649dc41f99ce7f0adf90e0425a8d0f0caba825e01746812f3fc30a227",
+    "shapes": 2874,
+    "points": 2048,
+    "ignored": 0
+  },
+  "dropout_global_0.h5": {
+    "sha256": "a6f72fd92274cbded8ec290f10cc41773e84d45e741bd2bee95dd0ae91c80111",
+    "shapes": 2874,
+    "points": 1536,
+    "ignored": 0
+  },
+  "dropout_global_1.h5": {
+    "sha256": "fa4a6d42da820c1c92860816c24d03fadce57ac09f06dac8815c9a52fd5555d7",
+    "shapes": 2874,
+    "points": 1280,
+    "ignored": 0
+  },
+  "dropout_global_2.h5": {
+    "sha256": "528f0e1d01a5cd4f312a33e14a79a8f1639ac2de38b2cbb8f6bfba0485c103c1",
+    "shapes": 2874,
+    "points": 1024,
+    "ignored": 0
+  },
+  "dropout_global_3.h5": {
+    "sha256": "620e7ed6378e3dadb595aefaa9b6f44b3cec106b61312d59f91ddb7524792044",
+    "shapes": 2874,
+    "points": 768,
+    "ignored": 0
+  },
+  "dropout_global_4.h5": {
+    "sha256": "f58925f6d8150900a4921d72eafc78265d165be6479eef8725afaa5acce63e6f",
+    "shapes": 2874,
+    "points": 512,
+    "ignored": 0
+  },
+  "dropout_local_0.h5": {
+    "sha256": "e8e70f51bdfe1d04fe6d3bd061c3f7f4a5f2dc762b68c454ede9119fbf0c2317",
+    "shapes": 2874,
+    "points": 1848,
+    "ignored": 0
+  },
+  "dropout_local_1.h5": {
+    "sha256": "ea9236f1cda4d5375bbda721670f338b50d0d6294271874d05981bda71901745",
+    "shapes": 2874,
+    "points": 1648,
+    "ignored": 0
+  },
+  "dropout_local_2.h5": {
+    "sha256": "03cb43852eb9d85669c041e7297b35d103c8b2eb1925ee84ef12cfaf5de0a1e3",
+    "shapes": 2874,
+    "points": 1448,
+    "ignored": 0
+  },
+  "dropout_local_3.h5": {
+    "sha256": "2c8bcbb323ae49869c424f21237a912ae53ae0c7b678802a2b2caf76bb872a8f",
+    "shapes": 2874,
+    "points": 1248,
+    "ignored": 0
+  },
+  "dropout_local_4.h5": {
+    "sha256": "94fb1c8d2a6b5dd844fa0af370e22ac4958e8a965bc7359b66500feb3f24cd41",
+    "shapes": 2874,
+    "points": 1048,
+    "ignored": 0
+  },
+  "jitter_0.h5": {
+    "sha256": "7ea93a64a02174c1213d79281a65352d09cfcaf93149eac4b80902ed33225743",
+    "shapes": 2874,
+    "points": 2048,
+    "ignored": 0
+  },
+  "jitter_1.h5": {
+    "sha256": "7520762af08dcc74d62d8fca4c75433694bf649b885afe3c269a7d527681ddb0",
+    "shapes": 2874,
+    "points": 2048,
+    "ignored": 0
+  },
+  "jitter_2.h5": {
+    "sha256": "00c23c91529333f57f26dbd014cf1958b375696afc394cec0c5af5bb59b68caf",
+    "shapes": 2874,
+    "points": 2048,
+    "ignored": 0
+  },
+  "jitter_3.h5": {
+    "sha256": "866c150d5c778bf86d850aada34645bae892578411b1b6457cdec405898176e0",
+    "shapes": 2874,
+    "points": 2048,
+    "ignored": 0
+  },
+  "jitter_4.h5": {
+    "sha256": "861762acc511e51221ce8976dbc5c14fe6ee3ad5db1c32ba50ce8aed3d88ed55",
+    "shapes": 2874,
+    "points": 2048,
+    "ignored": 0
+  },
+  "rotate_0.h5": {
+    "sha256": "2d2d0e4cc6ab2f8491c6e013c3f4b6297317d77b66dd7b743537edba3fc989b4",
+    "shapes": 2874,
+    "points": 2048,
+    "ignored": 0
+  },
+  "rotate_1.h5": {
+    "sha256": "8d08b997dc76c611310d670a6dfa9fac6f93e5b4d03feadc65fcde3b06b86464",
+    "shapes": 2874,
+    "points": 2048,
+    "ignored": 0
+  },
+  "rotate_2.h5": {
+    "sha256": "6f131d331ef320821393fc4dbbe76096b277ba3879f85b81167956ccad1ceb4d",
+    "shapes": 2874,
+    "points": 2048,
+    "ignored": 0
+  },
+  "rotate_3.h5": {
+    "sha256": "25731910e46797049881e550dbbd49da84853c0f5b691a198b4486b3cb700c88",
+    "shapes": 2874,
+    "points": 2048,
+    "ignored": 0
+  },
+  "rotate_4.h5": {
+    "sha256": "a51fe88aefce021197d3590a3975ed2cc27d2aea71db6c99aeb50242b1dc2529",
+    "shapes": 2874,
+    "points": 2048,
+    "ignored": 0
+  },
+  "scale_0.h5": {
+    "sha256": "6ff81af29a24bd738f1e303093af47cdef574e0f2fb1eb8de817f70b57da59b0",
+    "shapes": 2874,
+    "points": 2048,
+    "ignored": 0
+  },
+  "scale_1.h5": {
+    "sha256": "15fdea7f1e0f9822bed06b90722841349972331303e6cf371d4629633d487984",
+    "shapes": 2874,
+    "points": 2048,
+    "ignored": 0
+  },
+  "scale_2.h5": {
+    "sha256": "6e9aa540b895f79e07da3e362535922fe84b4ea9e40b2df44c6ae8c6360ce780",
+    "shapes": 2874,
+    "points": 2048,
+    "ignored": 0
+  },
+  "scale_3.h5": {
+    "sha256": "262d4b464bbd07dc44156eb57d5e5a514a3f4f9dc2fcf32eae0e2d89375ef743",
+    "shapes": 2874,
+    "points": 2048,
+    "ignored": 0
+  },
+  "scale_4.h5": {
+    "sha256": "eeed67bdeacd078c8cbfa0a8d74e74b6e9076bb46cf941366a804a71d01d3174",
+    "shapes": 2874,
+    "points": 2048,
+    "ignored": 0
+  }
+}
