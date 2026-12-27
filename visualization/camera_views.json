@@ -1,0 +1,11 @@
+{
+  "description": "Approved display cameras and orthographic projection choices for saved normalized ShapeNetPart samples. View settings do not transform source XYZ values.",
+  "objects": {
+    "Airplane": {"elevation": 30, "azimuth": 90, "roll": 0, "projection": "ortho", "projection_2d_axes": [0, 2], "axis_limits": [[-1.05, 1.05], [-1.05, 1.05], [-1.05, 1.05]], "aspect_ratio": [1.0, 1.0, 0.8], "additional_2d_views": [[0, 1], [1, 2]]},
+    "Car": {"elevation": 22, "azimuth": 42, "roll": 0, "projection": "ortho", "projection_2d_axes": [0, 2], "axis_limits": [[-1.05, 1.05], [-1.05, 1.05], [-1.05, 1.05]], "aspect_ratio": [1.0, 1.0, 0.8], "additional_2d_views": [[0, 1], [1, 2]]},
+    "Guitar": {"elevation": 10, "azimuth": 0, "roll": 0, "projection": "ortho", "projection_2d_axes": [1, 2], "axis_limits": [[-1.05, 1.05], [-1.05, 1.05], [-1.05, 1.05]], "aspect_ratio": [1.0, 1.0, 0.8]},
+    "Rocket": {"elevation": 22, "azimuth": 42, "roll": 0, "projection": "ortho", "projection_2d_axes": [0, 2], "axis_limits": [[-1.05, 1.05], [-1.05, 1.05], [-1.05, 1.05]], "aspect_ratio": [1.0, 1.0, 0.8]},
+    "Motorbike": {"elevation": 15, "azimuth": 135, "roll": 0, "projection": "ortho", "projection_2d_axes": [0, 1], "axis_limits": [[-1.25, 1.25], [-1.25, 1.25], [-1.25, 1.25]], "aspect_ratio": [1.0, 1.0, 0.8], "additional_2d_views": [[0, 2], [1, 2]]},
+    "Skateboard": {"elevation": 22, "azimuth": 42, "roll": 0, "projection": "ortho", "projection_2d_axes": [0, 1], "axis_limits": [[-1.05, 1.05], [-1.05, 1.05], [-1.05, 1.05]], "aspect_ratio": [1.0, 1.0, 0.8], "additional_2d_views": [[0, 2], [1, 2]]}
+  }
+}
